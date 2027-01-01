@@ -66,32 +66,6 @@
     },
     {
       "type": {
-        "value": "EVENT",
-        "desc": "Event"
-      },
-      "inherited": false,
-      "desc": "Reserves End of Term",
-      "from_date": "2026-12-14Z",
-      "status": {
-        "value": "OPEN",
-        "desc": "Open"
-      }
-    },
-    {
-      "type": {
-        "value": "EVENT",
-        "desc": "Event"
-      },
-      "inherited": false,
-      "desc": "Carrel Keys End of Term Due Date",
-      "from_date": "2026-12-21Z",
-      "status": {
-        "value": "OPEN",
-        "desc": "Open"
-      }
-    },
-    {
-      "type": {
         "value": "EXCEPTION",
         "desc": "Exception"
       },
@@ -112,8 +86,34 @@
         "desc": "Event"
       },
       "inherited": false,
+      "desc": "Reserves End of Term",
+      "from_date": "2027-04-26Z",
+      "status": {
+        "value": "OPEN",
+        "desc": "Open"
+      }
+    },
+    {
+      "type": {
+        "value": "EVENT",
+        "desc": "Event"
+      },
+      "inherited": false,
+      "desc": "Carrel Keys End of Term Due Date",
+      "from_date": "2027-04-30Z",
+      "status": {
+        "value": "OPEN",
+        "desc": "Open"
+      }
+    },
+    {
+      "type": {
+        "value": "EVENT",
+        "desc": "Event"
+      },
+      "inherited": false,
       "desc": "End of Term",
-      "from_date": "2027-01-04Z",
+      "from_date": "2027-04-30Z",
       "status": {
         "value": "OPEN",
         "desc": "Open"
